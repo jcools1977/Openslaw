@@ -2,6 +2,7 @@
 name: negative-space
 description: Metacognitive pre-execution analysis — teaches the agent to see what ISN'T there before acting on what IS. Zero-cost reasoning skill that reduces wasted turns, failed approaches, and scope drift by surfacing hidden assumptions, missing context, and implied constraints.
 version: 1.0.0
+author: J. DeVere Cooley
 user-invocable: false
 metadata:
   openclaw:
